@@ -5,40 +5,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LeadPing Real Estate</title>
 <style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f6fa;
-  color: #14213d;
-  text-align: center;
-}
-header {
-  background: #102442;
-  color: white;
-  padding: 35px 15px;
-}
-h1 { color: #e6bd62; }
-main { padding: 35px 20px; }
-button {
-  background: #d6ad52;
-  border: 0;
-  padding: 14px 25px;
-  border-radius: 8px;
-  font-weight: bold;
-  margin: 8px;
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f4f6fa;color:#14213d}
+header{background:#102442;color:white;padding:25px;text-align:center}
+h1{color:#e6bd62}
+nav{padding:15px;text-align:center;background:white}
+nav a{margin:10px;color:#102442;text-decoration:none;font-weight:bold}
+.hero{text-align:center;padding:65px 20px}
+.hero h2{font-size:38px}
+.hero p{font-size:18px}
+button{background:#d6ad52;border:0;padding:15px 25px;border-radius:8px;font-weight:bold;margin:8px}
+section{padding:30px 20px;text-align:center}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.card{background:white;padding:25px;border-radius:12px;width:260px}
+footer{background:#102442;color:white;text-align:center;padding:25px}
 </style>
 </head>
 <body>
 <header>
-<h1>LeadPing</h1>
-<p>Real Estate & Home Services</p>
+<h1>LeadPing Real Estate</h1>
+<p>Your Property. Your Future.</p>
 </header>
-<main>
-<h2>Find the right help for your home.</h2>
-<p>Connect with homeowners, contractors and real estate professionals.</p>
-<button>Explore Properties</button>
-<button>Join as a Contractor</button>
-</main>
+<nav>
+<a href="index.html">Home</a>
+<a href="properties.html">Properties</a>
+<a href="contractors.html">Contractors</a>
+<a href="login.html">Login</a>
+</nav>
+<div class="hero">
+<h2>Find Your Next Home</h2>
+<p>Buy, sell, rent and connect with trusted home professionals.</p>
+<button onclick="location.href='properties.html'">Explore Properties</button>
+<button onclick="location.href='contractors.html'">Find Contractors</button>
+</div>
+<section>
+<h2>Welcome to LeadPing</h2>
+<div class="cards">
+<div class="card"><h3>Buy a Home</h3><p>Explore available properties.</p></div>
+<div class="card"><h3>Rent a Home</h3><p>Discover places to rent.</p></div>
+<div class="card"><h3>Sell a Property</h3><p>Share your property listing.</p></div>
+<div class="card"><h3>Find Contractors</h3><p>Connect with home professionals.</p></div>
+</div>
+</section>
+<footer>LeadPing Real Estate © 2026</footer>
 </body>
 </html>
